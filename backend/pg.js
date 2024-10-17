@@ -26,7 +26,7 @@ const modelInitialize = async (embedding) => {
   hnswPgVectorStore = await PGVectorStore.initialize(embedding, hnswConfig);
   // create the index
   await hnswPgVectorStore.createHnswIndex({
-    dimensions: 1024,
+    dimensions: Number(process.env.EMBEDDING_DIMENSION) || 1024,
     efConstruction: 64,
     m: 16,
   });
