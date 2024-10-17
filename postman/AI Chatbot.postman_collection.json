@@ -1,0 +1,63 @@
+{
+	"info": {
+		"_postman_id": "fdd66a35-b18a-4782-b0e8-ba01a6681708",
+		"name": "AI Chatbot",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "26752557"
+	},
+	"item": [
+		{
+			"name": "AI chat",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\n    \"question\": \"saya membutuhkan produk dengan harga dibawah 50ribu\"\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "{{base_url}}/chat",
+					"host": [
+						"{{base_url}}"
+					],
+					"path": [
+						"chat"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "add-documents",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "file",
+							"type": "file",
+							"src": []
+						}
+					]
+				},
+				"url": {
+					"raw": "{{base_url}}/add-documents",
+					"host": [
+						"{{base_url}}"
+					],
+					"path": [
+						"add-documents"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
